@@ -1,0 +1,13 @@
+.hover-label:hover{
+  background-color: rgba(33, 33, 228, 0.486);
+  cursor: pointer;
+  }
+
+.border-dashed {
+  border: 1px dashed blue;
+}
+
+.page-container{
+  overflow: scroll;
+  max-height: 100vh;
+}

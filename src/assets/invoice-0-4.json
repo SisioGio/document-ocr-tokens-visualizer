@@ -1,0 +1,2046 @@
+{
+    "output_tokens": 2093,
+    "initial_tokens": 289,
+    "document_text": "\n\n\n\n\n\n\n             Bioplex                                                                              INVOICEBPXPN-00052\n\n             we love chemistry     Metformin Hydrochloride (BPXPO-00538)                                 2.15          32.25\n                    15           BPXPN-00046\n\n             5 Rue Bader         Avobenzone, Octisalate and Octocrylene                            16.99        254.85\n                                                                                              INVOICE # BPXINV-00550Narbonne, Aude, 1110015\n                                                                                                      DATE: 23.05.2021BPXPN-00069\n             Phone: +33 140 260294\n                    10           Carisoprodol                                                     34.99        349.90\n             TO:                                                   SHIP TO:BPXPN-00070\n\n             Roger Bigot                                           Roger Bigot10           Losartan Potassium                                               34.99        349.90\n             bonbono                                              bonbonoBPXPN-00047\n\n             4 Rue des Cites                                        4 Rue des CitesPentazocine Hydrochloride and Naloxone Hydrochloride              34.99        349.90\n             Aubervilliers, Seine-Saint-Denis, 93300                   Aubervilliers, Seine-Saint-Denis, 9330010           BPXPN-00051\n                    +33 148 340990\n             Phone:                                                Phone: +33 148 340990Omeprazole                                                       9.99        249.75\n                    25\n                                 BPXPN-00071\n\n             COMMENTS OR SPECIAL INSTRUCTIONS:25           Losartan Potassium                                                4.45         111.25\n             None                BPXPN-00019\n\n                    10           Saline                                                            7.89          78.90\n                                 BPXPN-00048\n\n                                 Titanium dioxide                                                  10.25        256.25\n                    25           BPXPN-00021\n\n                                 Bicalutamide                                                      2.15          53.75\n                           SALESPERSON                           P.O. NUMBER                     TERMS25                       (BPXPO-00538)\n                                 BPXPN-00049\n\n              Marianne de la Guillaume                     BPXPO-00536                       Due after 30 days15           Ampicillin sodium                                                 16.99        254.85\n                                 BPXPN-00050\n\n                    15           Octinoxate, Titanium Dioxide, Octisalate                             12.45         186.75\n                QUANTITY                            DESCRIPTION                         UNIT PRICE      TOTALBPXPN-00004\n\n                                 Cavia porcellus hair and cavia porcellus skin                         12.45        311.25\n                                 Dextromethorphan polistirex                                       12.45        124.501025           BPXPN-00020\n                                 BPXPN-00057\n                                                                                             SUBTOTAL      5964.50\n                                 Venlafaxine Hydrochloride                                         16.00        400.0025\n                                 BPXPN-00012\n                                                                                             SALES TAX       596.45\n                    25           Metoclopramide Hydrochloride (BPXPO-00537)                            9.99        249.75\n                                 BPXPN-00002                                       SHIPPING & HANDLING         50.00\n\n                                 Avobenzone, octinoxate                                            4.45          44.50\n                    10                                 (BPXPO-00538)                           TOTAL DUE      6610.95\n                                 BPXPN-00027\n\n                                                                                                                78.9010           Verapamil hydrochloride                                            7.89Make all checks payable to Bioplex\n                                 BPXPN-00066\n            Ifyou have any questions concerning this invoice, contact Marianne de la Guillaume, +33 140 260294,\n                                 Tiagabine hydrochloride                                           10.25         153.7515marianne.guillaume@bioplex.fr\n                                 BPXPN-00017\n\n                    10           Ziprasidone hydrochloride (BPXPO-00537)                               34.99        349.90\n                                 BPXPN-00044\n\n                                 Risperidone                                                      34.99        349.90THANK YOU FOR YOUR BUSINESS!\n                    10           BPXPN-00023\n\n\n                    10           Metoprolol succinate                                              34.99         349.90\n                                 BPXPN-00067\n\n                    10           Acetaminophen                                                  34.99        349.90\n                                 BPXPN-00045\n\n                    15           Sorafenib                                                        16.00        240.00\n                                 BPXPN-00018\n\n                                 Telmisartan                                                       9.99         149.85\n                    15\n                                 BPXPN-00022\n\n                    15           Famotidine                                                        4.45          66.75\n                                 BPXPN-00068\n\n                    15           Methylphenidate Hydrochloride                                      7.89         118.35\n                                 BPXPN-00005\n\n                    100           Ibuprofen (BPXPO-00538)                                               0.99          99.00\n\n\n\n            2\n",
+    "dom": [
+        {
+            "Page": 1,
+            "Width": 1275,
+            "Height": 1650,
+            "Boxes": [
+                {
+                    "text": "Bioplex",
+                    "Left": 124.0,
+                    "Top": 117.0,
+                    "Width": 91.0,
+                    "Height": 25.0
+                },
+                {
+                    "text": "INVOICE",
+                    "Left": 979.0,
+                    "Top": 120.0,
+                    "Width": 170.0,
+                    "Height": 31.0
+                },
+                {
+                    "text": "we",
+                    "Left": 124.0,
+                    "Top": 151.0,
+                    "Width": 23.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "love",
+                    "Left": 153.0,
+                    "Top": 148.0,
+                    "Width": 35.0,
+                    "Height": 13.0
+                },
+                {
+                    "text": "chemistry",
+                    "Left": 196.0,
+                    "Top": 147.0,
+                    "Width": 83.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "5",
+                    "Left": 124.0,
+                    "Top": 196.0,
+                    "Width": 9.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Rue",
+                    "Left": 140.0,
+                    "Top": 196.0,
+                    "Width": 34.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Bader",
+                    "Left": 182.0,
+                    "Top": 196.0,
+                    "Width": 51.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "INVOICE",
+                    "Left": 919.0,
+                    "Top": 210.0,
+                    "Width": 76.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "#",
+                    "Left": 1002.0,
+                    "Top": 209.0,
+                    "Width": 11.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "BPXINV-00550",
+                    "Left": 1020.0,
+                    "Top": 210.0,
+                    "Width": 131.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Narbonne,",
+                    "Left": 124.0,
+                    "Top": 220.0,
+                    "Width": 89.0,
+                    "Height": 16.0
+                },
+                {
+                    "text": "Aude,",
+                    "Left": 220.0,
+                    "Top": 220.0,
+                    "Width": 49.0,
+                    "Height": 16.0
+                },
+                {
+                    "text": "11100",
+                    "Left": 278.0,
+                    "Top": 219.0,
+                    "Width": 52.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "DATE:",
+                    "Left": 989.0,
+                    "Top": 233.0,
+                    "Width": 57.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "23.05.2021",
+                    "Left": 1054.0,
+                    "Top": 234.0,
+                    "Width": 95.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Phone:",
+                    "Left": 124.0,
+                    "Top": 243.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "+33",
+                    "Left": 192.0,
+                    "Top": 243.0,
+                    "Width": 31.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "140",
+                    "Left": 231.0,
+                    "Top": 243.0,
+                    "Width": 30.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "260294",
+                    "Left": 267.0,
+                    "Top": 243.0,
+                    "Width": 64.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "TO:",
+                    "Left": 123.0,
+                    "Top": 281.0,
+                    "Width": 32.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "SHIP",
+                    "Left": 648.0,
+                    "Top": 281.0,
+                    "Width": 44.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "TO:",
+                    "Left": 698.0,
+                    "Top": 281.0,
+                    "Width": 32.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Roger",
+                    "Left": 124.0,
+                    "Top": 305.0,
+                    "Width": 52.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "Bigot",
+                    "Left": 183.0,
+                    "Top": 304.0,
+                    "Width": 44.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "Roger",
+                    "Left": 648.0,
+                    "Top": 305.0,
+                    "Width": 53.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "Bigot",
+                    "Left": 707.0,
+                    "Top": 304.0,
+                    "Width": 44.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "bonbono",
+                    "Left": 123.0,
+                    "Top": 329.0,
+                    "Width": 75.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "bonbono",
+                    "Left": 648.0,
+                    "Top": 329.0,
+                    "Width": 75.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "4",
+                    "Left": 123.0,
+                    "Top": 352.0,
+                    "Width": 9.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Rue",
+                    "Left": 140.0,
+                    "Top": 352.0,
+                    "Width": 34.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "des",
+                    "Left": 181.0,
+                    "Top": 352.0,
+                    "Width": 31.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Cites",
+                    "Left": 218.0,
+                    "Top": 352.0,
+                    "Width": 43.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "4",
+                    "Left": 647.0,
+                    "Top": 352.0,
+                    "Width": 11.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Rue",
+                    "Left": 665.0,
+                    "Top": 352.0,
+                    "Width": 33.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "des",
+                    "Left": 705.0,
+                    "Top": 352.0,
+                    "Width": 30.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Cites",
+                    "Left": 742.0,
+                    "Top": 352.0,
+                    "Width": 44.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Aubervilliers,",
+                    "Left": 123.0,
+                    "Top": 376.0,
+                    "Width": 112.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "Seine-Saint-Denis,",
+                    "Left": 243.0,
+                    "Top": 376.0,
+                    "Width": 161.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "93300",
+                    "Left": 412.0,
+                    "Top": 376.0,
+                    "Width": 53.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Aubervilliers,",
+                    "Left": 648.0,
+                    "Top": 376.0,
+                    "Width": 111.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "Seine-Saint-Denis,",
+                    "Left": 768.0,
+                    "Top": 376.0,
+                    "Width": 162.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "93300",
+                    "Left": 936.0,
+                    "Top": 376.0,
+                    "Width": 53.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Phone:",
+                    "Left": 124.0,
+                    "Top": 400.0,
+                    "Width": 59.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "+33 148 340990",
+                    "Left": 192.0,
+                    "Top": 399.0,
+                    "Width": 140.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Phone:",
+                    "Left": 648.0,
+                    "Top": 400.0,
+                    "Width": 60.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "+33",
+                    "Left": 716.0,
+                    "Top": 400.0,
+                    "Width": 31.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "148",
+                    "Left": 755.0,
+                    "Top": 400.0,
+                    "Width": 31.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "340990",
+                    "Left": 792.0,
+                    "Top": 400.0,
+                    "Width": 64.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "COMMENTS",
+                    "Left": 125.0,
+                    "Top": 464.0,
+                    "Width": 111.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "OR",
+                    "Left": 242.0,
+                    "Top": 464.0,
+                    "Width": 28.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "SPECIAL",
+                    "Left": 277.0,
+                    "Top": 464.0,
+                    "Width": 83.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "INSTRUCTIONS:",
+                    "Left": 366.0,
+                    "Top": 464.0,
+                    "Width": 150.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "None",
+                    "Left": 125.0,
+                    "Top": 488.0,
+                    "Width": 44.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "SALESPERSON",
+                    "Left": 258.0,
+                    "Top": 626.0,
+                    "Width": 144.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "P.O.",
+                    "Left": 660.0,
+                    "Top": 627.0,
+                    "Width": 37.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "NUMBER",
+                    "Left": 705.0,
+                    "Top": 627.0,
+                    "Width": 83.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "TERMS",
+                    "Left": 997.0,
+                    "Top": 626.0,
+                    "Width": 67.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Marianne",
+                    "Left": 136.0,
+                    "Top": 673.0,
+                    "Width": 83.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "de",
+                    "Left": 226.0,
+                    "Top": 673.0,
+                    "Width": 22.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "la",
+                    "Left": 255.0,
+                    "Top": 673.0,
+                    "Width": 15.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Guillaume",
+                    "Left": 277.0,
+                    "Top": 672.0,
+                    "Width": 92.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPO-00536",
+                    "Left": 572.0,
+                    "Top": 672.0,
+                    "Width": 127.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Due",
+                    "Left": 923.0,
+                    "Top": 673.0,
+                    "Width": 34.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "after",
+                    "Left": 964.0,
+                    "Top": 673.0,
+                    "Width": 40.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "30",
+                    "Left": 1009.0,
+                    "Top": 673.0,
+                    "Width": 21.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "days",
+                    "Left": 1036.0,
+                    "Top": 673.0,
+                    "Width": 40.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "QUANTITY",
+                    "Left": 158.0,
+                    "Top": 746.0,
+                    "Width": 97.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "DESCRIPTION",
+                    "Left": 523.0,
+                    "Top": 746.0,
+                    "Width": 131.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "UNIT",
+                    "Left": 893.0,
+                    "Top": 744.0,
+                    "Width": 44.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "PRICE",
+                    "Left": 944.0,
+                    "Top": 744.0,
+                    "Width": 58.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "TOTAL",
+                    "Left": 1059.0,
+                    "Top": 744.0,
+                    "Width": 64.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Dextromethorphan",
+                    "Left": 325.0,
+                    "Top": 784.0,
+                    "Width": 161.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "polistirex",
+                    "Left": 493.0,
+                    "Top": 785.0,
+                    "Width": 76.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "12.45",
+                    "Left": 952.0,
+                    "Top": 784.0,
+                    "Width": 47.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "124.50",
+                    "Left": 1081.0,
+                    "Top": 784.0,
+                    "Width": 57.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 792.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "BPXPN-00057",
+                    "Left": 325.0,
+                    "Top": 804.0,
+                    "Width": 86.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "Venlafaxine",
+                    "Left": 324.0,
+                    "Top": 836.0,
+                    "Width": 102.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Hydrochloride",
+                    "Left": 433.0,
+                    "Top": 836.0,
+                    "Width": 119.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "16.00",
+                    "Left": 951.0,
+                    "Top": 836.0,
+                    "Width": 46.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "400.00",
+                    "Left": 1079.0,
+                    "Top": 836.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "25",
+                    "Left": 196.0,
+                    "Top": 844.0,
+                    "Width": 21.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "BPXPN-00012",
+                    "Left": 325.0,
+                    "Top": 856.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "25",
+                    "Left": 196.0,
+                    "Top": 895.0,
+                    "Width": 21.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Metoclopramide",
+                    "Left": 325.0,
+                    "Top": 887.0,
+                    "Width": 139.0,
+                    "Height": 19.0
+                },
+                {
+                    "text": "Hydrochloride",
+                    "Left": 469.0,
+                    "Top": 888.0,
+                    "Width": 119.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "(BPXPO-00537)",
+                    "Left": 594.0,
+                    "Top": 892.0,
+                    "Width": 95.0,
+                    "Height": 13.0
+                },
+                {
+                    "text": "9.99",
+                    "Left": 961.0,
+                    "Top": 888.0,
+                    "Width": 37.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "249.75",
+                    "Left": 1080.0,
+                    "Top": 888.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00002",
+                    "Left": 325.0,
+                    "Top": 908.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 948.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Avobenzone,",
+                    "Left": 324.0,
+                    "Top": 940.0,
+                    "Width": 113.0,
+                    "Height": 16.0
+                },
+                {
+                    "text": "octinoxate",
+                    "Left": 444.0,
+                    "Top": 940.0,
+                    "Width": 88.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "(BPXPO-00538)",
+                    "Left": 538.0,
+                    "Top": 944.0,
+                    "Width": 95.0,
+                    "Height": 13.0
+                },
+                {
+                    "text": "4.45",
+                    "Left": 961.0,
+                    "Top": 940.0,
+                    "Width": 37.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "44.50",
+                    "Left": 1091.0,
+                    "Top": 940.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00027",
+                    "Left": 325.0,
+                    "Top": 960.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "78.90",
+                    "Left": 1091.0,
+                    "Top": 992.0,
+                    "Width": 47.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 1000.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Verapamil",
+                    "Left": 324.0,
+                    "Top": 992.0,
+                    "Width": 87.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "hydrochloride",
+                    "Left": 418.0,
+                    "Top": 992.0,
+                    "Width": 117.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "7.89",
+                    "Left": 961.0,
+                    "Top": 992.0,
+                    "Width": 37.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "BPXPN-00066",
+                    "Left": 324.0,
+                    "Top": 1012.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "Tiagabine",
+                    "Left": 324.0,
+                    "Top": 1044.0,
+                    "Width": 85.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "hydrochloride",
+                    "Left": 416.0,
+                    "Top": 1044.0,
+                    "Width": 117.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "10.25",
+                    "Left": 952.0,
+                    "Top": 1044.0,
+                    "Width": 46.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "153.75",
+                    "Left": 1081.0,
+                    "Top": 1044.0,
+                    "Width": 57.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 1052.0,
+                    "Width": 19.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00017",
+                    "Left": 325.0,
+                    "Top": 1065.0,
+                    "Width": 85.0,
+                    "Height": 10.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 1103.0,
+                    "Width": 19.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Ziprasidone",
+                    "Left": 325.0,
+                    "Top": 1096.0,
+                    "Width": 101.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "hydrochloride",
+                    "Left": 433.0,
+                    "Top": 1096.0,
+                    "Width": 116.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "(BPXPO-00537)",
+                    "Left": 555.0,
+                    "Top": 1100.0,
+                    "Width": 95.0,
+                    "Height": 13.0
+                },
+                {
+                    "text": "34.99",
+                    "Left": 950.0,
+                    "Top": 1096.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "349.90",
+                    "Left": 1080.0,
+                    "Top": 1096.0,
+                    "Width": 58.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00044",
+                    "Left": 325.0,
+                    "Top": 1116.0,
+                    "Width": 85.0,
+                    "Height": 10.0
+                },
+                {
+                    "text": "Risperidone",
+                    "Left": 325.0,
+                    "Top": 1148.0,
+                    "Width": 103.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "34.99",
+                    "Left": 950.0,
+                    "Top": 1148.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "349.90",
+                    "Left": 1080.0,
+                    "Top": 1148.0,
+                    "Width": 58.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 1156.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "BPXPN-00023",
+                    "Left": 325.0,
+                    "Top": 1167.0,
+                    "Width": 86.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 1207.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Metoprolol",
+                    "Left": 325.0,
+                    "Top": 1200.0,
+                    "Width": 89.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "succinate",
+                    "Left": 422.0,
+                    "Top": 1200.0,
+                    "Width": 81.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "34.99",
+                    "Left": 950.0,
+                    "Top": 1200.0,
+                    "Width": 47.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "349.90",
+                    "Left": 1080.0,
+                    "Top": 1200.0,
+                    "Width": 58.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00067",
+                    "Left": 325.0,
+                    "Top": 1220.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 1259.0,
+                    "Width": 19.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Acetaminophen",
+                    "Left": 324.0,
+                    "Top": 1252.0,
+                    "Width": 135.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "34.99",
+                    "Left": 950.0,
+                    "Top": 1252.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "349.90",
+                    "Left": 1080.0,
+                    "Top": 1252.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00045",
+                    "Left": 325.0,
+                    "Top": 1272.0,
+                    "Width": 85.0,
+                    "Height": 10.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 1311.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Sorafenib",
+                    "Left": 325.0,
+                    "Top": 1304.0,
+                    "Width": 82.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "16.00",
+                    "Left": 952.0,
+                    "Top": 1304.0,
+                    "Width": 46.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "240.00",
+                    "Left": 1080.0,
+                    "Top": 1304.0,
+                    "Width": 58.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00018",
+                    "Left": 325.0,
+                    "Top": 1324.0,
+                    "Width": 85.0,
+                    "Height": 10.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 1363.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Telmisartan",
+                    "Left": 325.0,
+                    "Top": 1356.0,
+                    "Width": 101.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "9.99",
+                    "Left": 961.0,
+                    "Top": 1356.0,
+                    "Width": 37.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "149.85",
+                    "Left": 1081.0,
+                    "Top": 1356.0,
+                    "Width": 57.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00022",
+                    "Left": 324.0,
+                    "Top": 1376.0,
+                    "Width": 87.0,
+                    "Height": 12.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 1415.0,
+                    "Width": 19.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Famotidine",
+                    "Left": 325.0,
+                    "Top": 1408.0,
+                    "Width": 94.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "4.45",
+                    "Left": 961.0,
+                    "Top": 1408.0,
+                    "Width": 37.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "66.75",
+                    "Left": 1091.0,
+                    "Top": 1408.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00068",
+                    "Left": 324.0,
+                    "Top": 1428.0,
+                    "Width": 86.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 1467.0,
+                    "Width": 19.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Methylphenidate",
+                    "Left": 325.0,
+                    "Top": 1460.0,
+                    "Width": 142.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "Hydrochloride",
+                    "Left": 474.0,
+                    "Top": 1460.0,
+                    "Width": 120.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "7.89",
+                    "Left": 961.0,
+                    "Top": 1460.0,
+                    "Width": 37.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "118.35",
+                    "Left": 1082.0,
+                    "Top": 1460.0,
+                    "Width": 57.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00005",
+                    "Left": 325.0,
+                    "Top": 1480.0,
+                    "Width": 84.0,
+                    "Height": 10.0
+                },
+                {
+                    "text": "100",
+                    "Left": 192.0,
+                    "Top": 1512.0,
+                    "Width": 30.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Ibuprofen",
+                    "Left": 325.0,
+                    "Top": 1512.0,
+                    "Width": 81.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "(BPXPO-00538)",
+                    "Left": 412.0,
+                    "Top": 1516.0,
+                    "Width": 95.0,
+                    "Height": 13.0
+                },
+                {
+                    "text": "0.99",
+                    "Left": 961.0,
+                    "Top": 1512.0,
+                    "Width": 37.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "99.00",
+                    "Left": 1091.0,
+                    "Top": 1512.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                }
+            ],
+            "Image": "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"
+        },
+        {
+            "Page": 2,
+            "Width": 1275,
+            "Height": 1650,
+            "Boxes": [
+                {
+                    "text": "BPXPN-00052",
+                    "Left": 325.0,
+                    "Top": 122.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 161.0,
+                    "Width": 20.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Metformin",
+                    "Left": 325.0,
+                    "Top": 154.0,
+                    "Width": 85.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Hydrochloride",
+                    "Left": 418.0,
+                    "Top": 155.0,
+                    "Width": 119.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "(BPXPO-00538)",
+                    "Left": 542.0,
+                    "Top": 159.0,
+                    "Width": 96.0,
+                    "Height": 13.0
+                },
+                {
+                    "text": "2.15",
+                    "Left": 960.0,
+                    "Top": 155.0,
+                    "Width": 38.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "32.25",
+                    "Left": 1091.0,
+                    "Top": 154.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00046",
+                    "Left": 325.0,
+                    "Top": 174.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 214.0,
+                    "Width": 19.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Avobenzone,",
+                    "Left": 324.0,
+                    "Top": 207.0,
+                    "Width": 113.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "Octisalate",
+                    "Left": 444.0,
+                    "Top": 206.0,
+                    "Width": 86.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "and",
+                    "Left": 537.0,
+                    "Top": 207.0,
+                    "Width": 32.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Octocrylene",
+                    "Left": 576.0,
+                    "Top": 206.0,
+                    "Width": 104.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "16.99",
+                    "Left": 951.0,
+                    "Top": 207.0,
+                    "Width": 47.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "254.85",
+                    "Left": 1079.0,
+                    "Top": 207.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00069",
+                    "Left": 324.0,
+                    "Top": 226.0,
+                    "Width": 87.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 266.0,
+                    "Width": 20.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Carisoprodol",
+                    "Left": 324.0,
+                    "Top": 258.0,
+                    "Width": 110.0,
+                    "Height": 19.0
+                },
+                {
+                    "text": "34.99",
+                    "Left": 950.0,
+                    "Top": 259.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "349.90",
+                    "Left": 1080.0,
+                    "Top": 259.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00070",
+                    "Left": 325.0,
+                    "Top": 278.0,
+                    "Width": 86.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 317.0,
+                    "Width": 20.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Losartan",
+                    "Left": 325.0,
+                    "Top": 311.0,
+                    "Width": 75.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Potassium",
+                    "Left": 407.0,
+                    "Top": 310.0,
+                    "Width": 89.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "34.99",
+                    "Left": 950.0,
+                    "Top": 310.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "349.90",
+                    "Left": 1080.0,
+                    "Top": 310.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00047",
+                    "Left": 324.0,
+                    "Top": 330.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 369.0,
+                    "Width": 20.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Pentazocine",
+                    "Left": 325.0,
+                    "Top": 362.0,
+                    "Width": 106.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Hydrochloride",
+                    "Left": 438.0,
+                    "Top": 362.0,
+                    "Width": 120.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "and",
+                    "Left": 564.0,
+                    "Top": 362.0,
+                    "Width": 31.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Naloxone",
+                    "Left": 603.0,
+                    "Top": 362.0,
+                    "Width": 81.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Hydrochloride",
+                    "Left": 691.0,
+                    "Top": 362.0,
+                    "Width": 119.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "34.99",
+                    "Left": 950.0,
+                    "Top": 362.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "349.90",
+                    "Left": 1080.0,
+                    "Top": 362.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00051",
+                    "Left": 325.0,
+                    "Top": 382.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "25",
+                    "Left": 196.0,
+                    "Top": 422.0,
+                    "Width": 21.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Omeprazole",
+                    "Left": 324.0,
+                    "Top": 414.0,
+                    "Width": 106.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "9.99",
+                    "Left": 961.0,
+                    "Top": 414.0,
+                    "Width": 38.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "249.75",
+                    "Left": 1080.0,
+                    "Top": 414.0,
+                    "Width": 59.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "BPXPN-00071",
+                    "Left": 325.0,
+                    "Top": 433.0,
+                    "Width": 83.0,
+                    "Height": 12.0
+                },
+                {
+                    "text": "25",
+                    "Left": 196.0,
+                    "Top": 473.0,
+                    "Width": 21.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Losartan",
+                    "Left": 325.0,
+                    "Top": 466.0,
+                    "Width": 75.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Potassium",
+                    "Left": 407.0,
+                    "Top": 466.0,
+                    "Width": 89.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "4.45",
+                    "Left": 960.0,
+                    "Top": 466.0,
+                    "Width": 38.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "111.25",
+                    "Left": 1081.0,
+                    "Top": 466.0,
+                    "Width": 57.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00019",
+                    "Left": 325.0,
+                    "Top": 486.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "10",
+                    "Left": 198.0,
+                    "Top": 525.0,
+                    "Width": 20.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Saline",
+                    "Left": 325.0,
+                    "Top": 518.0,
+                    "Width": 53.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "7.89",
+                    "Left": 961.0,
+                    "Top": 518.0,
+                    "Width": 37.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "78.90",
+                    "Left": 1091.0,
+                    "Top": 518.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00048",
+                    "Left": 325.0,
+                    "Top": 538.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "25",
+                    "Left": 196.0,
+                    "Top": 578.0,
+                    "Width": 21.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Titanium",
+                    "Left": 324.0,
+                    "Top": 570.0,
+                    "Width": 74.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "dioxide",
+                    "Left": 405.0,
+                    "Top": 570.0,
+                    "Width": 61.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "10.25",
+                    "Left": 951.0,
+                    "Top": 570.0,
+                    "Width": 47.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "256.25",
+                    "Left": 1080.0,
+                    "Top": 570.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00021",
+                    "Left": 324.0,
+                    "Top": 590.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "25",
+                    "Left": 196.0,
+                    "Top": 629.0,
+                    "Width": 21.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Bicalutamide",
+                    "Left": 324.0,
+                    "Top": 622.0,
+                    "Width": 111.0,
+                    "Height": 16.0
+                },
+                {
+                    "text": "(BPXPO-00538)",
+                    "Left": 441.0,
+                    "Top": 626.0,
+                    "Width": 96.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "2.15",
+                    "Left": 960.0,
+                    "Top": 622.0,
+                    "Width": 38.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "53.75",
+                    "Left": 1091.0,
+                    "Top": 622.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00049",
+                    "Left": 324.0,
+                    "Top": 642.0,
+                    "Width": 86.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "15",
+                    "Left": 198.0,
+                    "Top": 681.0,
+                    "Width": 20.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Ampicillin",
+                    "Left": 323.0,
+                    "Top": 674.0,
+                    "Width": 83.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "sodium",
+                    "Left": 413.0,
+                    "Top": 674.0,
+                    "Width": 62.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "16.99",
+                    "Left": 951.0,
+                    "Top": 674.0,
+                    "Width": 47.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "254.85",
+                    "Left": 1080.0,
+                    "Top": 674.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00050",
+                    "Left": 324.0,
+                    "Top": 694.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "15",
+                    "Left": 197.0,
+                    "Top": 733.0,
+                    "Width": 21.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Octinoxate,",
+                    "Left": 324.0,
+                    "Top": 726.0,
+                    "Width": 98.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "Titanium",
+                    "Left": 429.0,
+                    "Top": 726.0,
+                    "Width": 74.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Dioxide,",
+                    "Left": 511.0,
+                    "Top": 726.0,
+                    "Width": 69.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "Octisalate",
+                    "Left": 587.0,
+                    "Top": 726.0,
+                    "Width": 86.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "12.45",
+                    "Left": 951.0,
+                    "Top": 726.0,
+                    "Width": 47.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "186.75",
+                    "Left": 1081.0,
+                    "Top": 726.0,
+                    "Width": 57.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00004",
+                    "Left": 325.0,
+                    "Top": 746.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "25",
+                    "Left": 196.0,
+                    "Top": 785.0,
+                    "Width": 21.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Cavia",
+                    "Left": 324.0,
+                    "Top": 778.0,
+                    "Width": 49.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "porcellus",
+                    "Left": 380.0,
+                    "Top": 778.0,
+                    "Width": 78.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "hair",
+                    "Left": 465.0,
+                    "Top": 778.0,
+                    "Width": 32.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "and",
+                    "Left": 503.0,
+                    "Top": 778.0,
+                    "Width": 31.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "cavia",
+                    "Left": 541.0,
+                    "Top": 778.0,
+                    "Width": 44.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "porcellus",
+                    "Left": 592.0,
+                    "Top": 778.0,
+                    "Width": 78.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "skin",
+                    "Left": 676.0,
+                    "Top": 778.0,
+                    "Width": 34.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "12.45",
+                    "Left": 951.0,
+                    "Top": 778.0,
+                    "Width": 47.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "311.25",
+                    "Left": 1080.0,
+                    "Top": 778.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BPXPN-00020",
+                    "Left": 325.0,
+                    "Top": 798.0,
+                    "Width": 85.0,
+                    "Height": 11.0
+                },
+                {
+                    "text": "SUBTOTAL",
+                    "Left": 904.0,
+                    "Top": 830.0,
+                    "Width": 104.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "5964.50",
+                    "Left": 1069.0,
+                    "Top": 830.0,
+                    "Width": 70.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "SALES",
+                    "Left": 904.0,
+                    "Top": 870.0,
+                    "Width": 61.0,
+                    "Height": 16.0
+                },
+                {
+                    "text": "TAX",
+                    "Left": 971.0,
+                    "Top": 870.0,
+                    "Width": 38.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "596.45",
+                    "Left": 1080.0,
+                    "Top": 870.0,
+                    "Width": 59.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "SHIPPING",
+                    "Left": 792.0,
+                    "Top": 909.0,
+                    "Width": 92.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "&",
+                    "Left": 891.0,
+                    "Top": 910.0,
+                    "Width": 13.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "HANDLING",
+                    "Left": 909.0,
+                    "Top": 910.0,
+                    "Width": 99.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "50.00",
+                    "Left": 1091.0,
+                    "Top": 910.0,
+                    "Width": 48.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "TOTAL",
+                    "Left": 900.0,
+                    "Top": 949.0,
+                    "Width": 62.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "DUE",
+                    "Left": 969.0,
+                    "Top": 950.0,
+                    "Width": 39.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "6610.95",
+                    "Left": 1068.0,
+                    "Top": 950.0,
+                    "Width": 70.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Make",
+                    "Left": 113.0,
+                    "Top": 1007.0,
+                    "Width": 46.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "all",
+                    "Left": 165.0,
+                    "Top": 1007.0,
+                    "Width": 19.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "checks",
+                    "Left": 191.0,
+                    "Top": 1007.0,
+                    "Width": 60.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "payable",
+                    "Left": 257.0,
+                    "Top": 1007.0,
+                    "Width": 68.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "to",
+                    "Left": 331.0,
+                    "Top": 1007.0,
+                    "Width": 16.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Bioplex",
+                    "Left": 354.0,
+                    "Top": 1006.0,
+                    "Width": 64.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "If",
+                    "Left": 113.0,
+                    "Top": 1030.0,
+                    "Width": 11.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "you",
+                    "Left": 128.0,
+                    "Top": 1034.0,
+                    "Width": 31.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "have",
+                    "Left": 166.0,
+                    "Top": 1031.0,
+                    "Width": 41.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "any",
+                    "Left": 214.0,
+                    "Top": 1034.0,
+                    "Width": 31.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "questions",
+                    "Left": 251.0,
+                    "Top": 1031.0,
+                    "Width": 83.0,
+                    "Height": 18.0
+                },
+                {
+                    "text": "concerning",
+                    "Left": 340.0,
+                    "Top": 1031.0,
+                    "Width": 95.0,
+                    "Height": 19.0
+                },
+                {
+                    "text": "this",
+                    "Left": 442.0,
+                    "Top": 1030.0,
+                    "Width": 30.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "invoice,",
+                    "Left": 478.0,
+                    "Top": 1030.0,
+                    "Width": 67.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "contact",
+                    "Left": 551.0,
+                    "Top": 1031.0,
+                    "Width": 64.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "Marianne",
+                    "Left": 621.0,
+                    "Top": 1031.0,
+                    "Width": 80.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "de",
+                    "Left": 707.0,
+                    "Top": 1031.0,
+                    "Width": 22.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "la",
+                    "Left": 735.0,
+                    "Top": 1031.0,
+                    "Width": 15.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "Guillaume,",
+                    "Left": 756.0,
+                    "Top": 1030.0,
+                    "Width": 92.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "+33",
+                    "Left": 856.0,
+                    "Top": 1030.0,
+                    "Width": 32.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "140",
+                    "Left": 896.0,
+                    "Top": 1030.0,
+                    "Width": 30.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "260294,",
+                    "Left": 932.0,
+                    "Top": 1030.0,
+                    "Width": 70.0,
+                    "Height": 17.0
+                },
+                {
+                    "text": "marianne.guillaume@bioplex.fr",
+                    "Left": 117.0,
+                    "Top": 1053.0,
+                    "Width": 266.0,
+                    "Height": 19.0
+                },
+                {
+                    "text": "THANK",
+                    "Left": 469.0,
+                    "Top": 1140.0,
+                    "Width": 69.0,
+                    "Height": 14.0
+                },
+                {
+                    "text": "YOU",
+                    "Left": 543.0,
+                    "Top": 1140.0,
+                    "Width": 41.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "FOR",
+                    "Left": 591.0,
+                    "Top": 1140.0,
+                    "Width": 40.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "YOUR",
+                    "Left": 636.0,
+                    "Top": 1140.0,
+                    "Width": 56.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "BUSINESS!",
+                    "Left": 699.0,
+                    "Top": 1140.0,
+                    "Width": 104.0,
+                    "Height": 15.0
+                },
+                {
+                    "text": "2",
+                    "Left": 112.0,
+                    "Top": 1571.0,
+                    "Width": 11.0,
+                    "Height": 15.0
+                }
+            ],
+            "Image": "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"
+        }
+    ]
+}
